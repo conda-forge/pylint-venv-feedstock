@@ -19,7 +19,7 @@ requirements:
   host:
     - pip
     - python {{ python_min }}
-    - poetry-core >=1.0.0
+    - uv_build >=0.14.0,<0.15.0
   run:
     - python >={{ python_min }}
 
